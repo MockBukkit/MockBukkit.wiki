@@ -51,6 +51,6 @@ Now you can start using MockBukkit.
 
 ## Articles
 Here are some links to wiki pages that might help you.
-[Adding players and using PlayerMock](PlayerMock.md)
-[Using the EntityMock](EntityMock.md)
-[Using the MessageTarget interface](MessageTarget.md)
+- [Adding players and using PlayerMock](PlayerMock)
+- [Using the EntityMock](EntityMock)
+- [Using the MessageTarget interface](MessageTarget)

@@ -9,6 +9,10 @@ First, add this to your ```build.gradle```
 repositories {
     maven { url 'https://jitpack.io' }
 }
+dependencies {
+    testCompile 'junit:junit:4.12'
+    testCompile 'com.github.seeseemelk:MockBukkit:master-SNAPSHOT'
+}
 ```
 
 Then make sure your plugin's main class has the following two constructors

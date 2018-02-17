@@ -1,1 +1,56 @@
-Welcome to the MockBukkit wiki!
+# Introduction
+MockBukkit is a framework that allows you to unit test a Bukkit plugin easily.
+In order to start using it you will need to add it to your build.gradle and
+an extra constructor
+
+## Gradle integration
+First, add this to your ```build.gradle```
+```gradle
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+```
+
+Then make sure your plugin's main class has the following two constructors
+```java
+public class MyPlugin extends JavaPlugin
+{
+    public MyPlugin()
+    {
+        super();
+    }
+
+    protected MyPlugin(JavaPluginLoader loader, PluginDescriptionFile description, File dataFolder, File file)
+    {
+        super(loader, desecription, dataFolder, file);
+    }
+}
+```
+
+You can now start using MockBukkit.
+In your unit test class make sure you have got a ```@Before``` and ```@After``` methods like this
+```java
+private ServerMock server;
+private MyPlugin plugin;
+
+@Before
+public void setUp()
+{
+    server = MockBukkit.mock();
+    plugin = (MyPlugin) MockBukkit.load(MyPlugin.class);
+}
+
+@After
+public void tearDown()
+{
+    MockBukkit.unload();
+}
+```
+
+Now you can start using MockBukkit.
+
+## Articles
+Here are some links to wiki pages that might help you.
+[Adding players and using PlayerMock](PlayerMock.md)
+[Using the EntityMock](EntityMock.md)
+[Using the MessageTarget interface](MessageTarget.md)

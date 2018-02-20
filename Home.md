@@ -53,6 +53,15 @@ public void tearDown()
 
 Now you can start using MockBukkit.
 
+## My tests are being skipped!? (UnimplementedOperationException)
+Sometimes your code may use a method that is not yet implemented in MockBukkit.
+When this happens MockBukkit will, instead of returning placeholder values, throw
+an `UnimplementedOperationException`.
+These exception extends `AssumationException` and will cause the test to be skipped.
+
+These exceptions should just be ignored, though pull requests that add functionality
+to MockBukkit are always welcome!
+
 ## Articles
 These links will help you get started with different components of MockBukkit:
 - [Adding players and using PlayerMock](PlayerMock)

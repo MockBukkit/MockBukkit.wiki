@@ -59,3 +59,4 @@ These links will help you get started with different components of MockBukkit:
 - [Using the EntityMock](EntityMock)
 - [Using the MessageTarget interface](MessageTarget)
 - [Using the WorldMock to easily created worlds on-the-fly](WorldMock)
+- [Testing delays and timers using the BukkitSchedulerMock](BukkitSchedulerMock)

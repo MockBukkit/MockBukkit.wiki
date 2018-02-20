@@ -54,7 +54,7 @@ public void tearDown()
 Now you can start using MockBukkit.
 
 ## Articles
-Here are some links to wiki pages that might help you.
+These links will help you get started with different components of MockBukkit:
 - [Adding players and using PlayerMock](PlayerMock)
 - [Using the EntityMock](EntityMock)
 - [Using the MessageTarget interface](MessageTarget)

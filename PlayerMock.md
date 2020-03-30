@@ -8,8 +8,7 @@ PlayerMock player = server.addPlayer();
 
 If you want to customise the object before adding it (such as setting a user name), this can be used:
 ```java
-PlayerMock player = new PlayerMock("my-username");
-server.addPlayer(player);
+PlayerMock player = server.addPlayer(player)
 ```
 One can also add a UUID after the username if needed.
 

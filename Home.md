@@ -4,14 +4,17 @@ In order to start using it you will need to add it to your build.gradle and
 an extra constructor
 
 ## Gradle integration
-First, add this to your ```build.gradle```
+The following snippet has to be added to your `build.gradle` file.
+It will add MockBukkit as a test dependency.
+(for more information about this, see the `README.md` which is updated more frequently)
 ```gradle
 repositories {
-    maven { url 'https://jitpack.io' }
+	mavenCentral()
+	maven { url 'https://hub.spigotmc.org/nexus/content/repositories/public/' }
 }
+
 dependencies {
-    testCompile 'junit:junit:4.12'
-    testCompile 'com.github.seeseemelk:MockBukkit:master-SNAPSHOT'
+	testImplementation 'com.github.seeseemelk:MockBukkit-v1.14:0.2.1'
 }
 ```
 
